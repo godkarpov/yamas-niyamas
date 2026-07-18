@@ -56,7 +56,7 @@ export default function DailyQuestion() {
           <button
             type="button"
             onClick={regenerate}
-            className="mt-10 w-full rounded-2xl bg-accent px-6 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#141414] transition-opacity duration-200 hover:opacity-90"
+            className="mt-10 w-full rounded-2xl bg-accent px-6 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#141414] transition-colors duration-200 hover:bg-[#dd4b1a]"
           >
             Ещё вопрос
           </button>

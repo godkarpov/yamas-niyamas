@@ -28,14 +28,17 @@ function RandomQuestionCard() {
       <a
         href="#daily-question"
         onClick={() => window.dispatchEvent(new Event("yn:regen-question"))}
-        className="flex h-full flex-col justify-between rounded-3xl p-6"
+        className="group flex h-full flex-col justify-between rounded-3xl p-6"
       >
         <span className="text-[10px] font-semibold uppercase tracking-[0.18em]">
           Вопрос дня
         </span>
         <span className="font-display text-2xl font-semibold uppercase tracking-tight">
           Случайный вопрос{" "}
-          <span aria-hidden className="inline-block">
+          <span
+            aria-hidden
+            className="inline-block transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+          >
             ↗
           </span>
         </span>

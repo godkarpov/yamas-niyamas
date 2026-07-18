@@ -10,24 +10,39 @@ export default function Hero() {
         >
           #01
         </p>
-        <h1 className="mx-auto max-w-5xl font-display text-4xl font-bold uppercase leading-[1.05] tracking-tight sm:text-5xl md:text-7xl">
-          Десять принципов внутренней и&nbsp;внешней ясности
-        </h1>
+        {/* Двухстрочный лок-ап: кегли строк подогнаны так, чтобы обе строки
+            заполняли одну и ту же ширину (cqw — от ширины контейнера) */}
+        <div className="mx-auto max-w-4xl [container-type:inline-size]">
+          <h1 className="font-display font-bold uppercase tracking-tight">
+            <span className="block whitespace-nowrap text-[9.53cqw] leading-[1.05]">
+              Десять принципов
+            </span>
+            <span className="block whitespace-nowrap text-[5.72cqw] leading-[1.35]">
+              внутренней и&nbsp;внешней ясности
+            </span>
+          </h1>
+        </div>
         <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted md:text-lg">
           {intro.lead}
         </p>
-        <div className="mx-auto mt-10 flex max-w-md flex-col items-stretch justify-center gap-3 sm:max-w-none sm:flex-row">
+        <div className="mx-auto mt-10 flex max-w-md flex-col items-center justify-center gap-4 sm:max-w-none sm:flex-row sm:gap-8">
           <a
             href="#principles"
-            className="rounded-full bg-accent px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#141414] transition-opacity duration-200 hover:opacity-90"
+            className="w-full rounded-full bg-accent px-8 py-3.5 text-center text-xs font-semibold uppercase tracking-[0.16em] text-[#141414] transition-colors duration-200 hover:bg-[#dd4b1a] sm:w-auto"
           >
             Исследовать принципы
           </a>
           <a
             href="#daily-question"
-            className="rounded-full border border-line px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] transition-colors duration-200 hover:border-ink/40"
+            className="group inline-flex items-center gap-2 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-muted transition-colors duration-200 hover:text-ink"
           >
             Случайный вопрос
+            <span
+              aria-hidden
+              className="inline-block transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+            >
+              ↗
+            </span>
           </a>
         </div>
       </section>
