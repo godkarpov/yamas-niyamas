@@ -29,7 +29,7 @@ export default function AccordionSection({
           aria-expanded={expanded}
           aria-controls={panelId}
           onClick={onToggle}
-          className="flex w-full items-center justify-between gap-3 py-3 text-left text-[11px] font-semibold uppercase tracking-[0.16em]"
+          className="flex w-full items-center justify-between gap-3 py-3 text-left font-display text-[15px] font-medium"
         >
           {title}
           <span
