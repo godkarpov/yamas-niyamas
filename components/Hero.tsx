@@ -3,13 +3,7 @@ import { intro } from "@/data/principles";
 export default function Hero() {
   return (
     <>
-      <section className="px-4 pb-24 pt-20 text-center sm:px-6 md:pb-32 md:pt-28">
-        <p
-          aria-hidden
-          className="mb-4 text-xs uppercase tracking-[0.3em] text-muted"
-        >
-          #01
-        </p>
+      <section className="px-4 pb-18 pt-16 text-center sm:px-6 md:pb-24 md:pt-22">
         {/* Двухстрочный лок-ап: кегли строк подогнаны так, чтобы обе строки
             заполняли одну и ту же ширину (cqw — от ширины контейнера) */}
         <div className="mx-auto max-w-4xl [container-type:inline-size]">
@@ -47,15 +41,9 @@ export default function Hero() {
         </div>
       </section>
 
-      <section aria-labelledby="about-heading" className="border-t border-line py-24 md:py-32">
+      <section aria-labelledby="about-heading" className="border-t border-line py-18 md:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mb-12 text-center md:mb-16">
-            <p
-              aria-hidden
-              className="mb-3 text-xs uppercase tracking-[0.3em] text-muted"
-            >
-              #02
-            </p>
             <h2
               id="about-heading"
               className="font-display text-3xl font-semibold uppercase tracking-tight sm:text-4xl md:text-5xl"
@@ -71,8 +59,8 @@ export default function Hero() {
                 Отношения с миром
               </p>
               <p className="text-sm leading-relaxed md:text-base">
-                <strong className="font-semibold">Ямы</strong>{" "}
-                {intro.yamas.replace(/^Ямы\s/, "")}
+                <strong className="font-semibold">Принципы ямы</strong>{" "}
+                {intro.yamas.replace(/^Принципы ямы\s/, "")}
               </p>
             </div>
             <div className="rounded-3xl border border-line p-6">
@@ -81,8 +69,8 @@ export default function Hero() {
                 Внутренняя практика
               </p>
               <p className="text-sm leading-relaxed md:text-base">
-                <strong className="font-semibold">Ниямы</strong>{" "}
-                {intro.niyamas.replace(/^Ниямы\s/, "")}
+                <strong className="font-semibold">Принципы ниямы</strong>{" "}
+                {intro.niyamas.replace(/^Принципы ниямы\s/, "")}
               </p>
             </div>
           </div>

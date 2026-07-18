@@ -40,10 +40,10 @@ export default function DailyQuestion() {
   return (
     <section
       id="daily-question"
-      className="scroll-mt-24 border-t border-line py-24 md:py-32"
+      className="scroll-mt-24 border-t border-line py-18 md:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <SectionHeading index="#06" title="Вопрос дня" />
+        <SectionHeading title="Вопрос дня" />
         <div className="mx-auto max-w-2xl text-center">
           <div aria-live="polite">
             <p className="mb-4 text-xs uppercase tracking-[0.24em] text-accent-ink">
