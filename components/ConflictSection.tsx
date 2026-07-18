@@ -7,9 +7,9 @@ import { conflicts } from "@/data/principles";
  */
 export default function ConflictSection() {
   return (
-    <section id="conflicts" className="scroll-mt-24 border-t border-line py-24 md:py-32">
+    <section id="conflicts" className="scroll-mt-24 border-t border-line py-18 md:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <SectionHeading index="#04" title="Когда принципы конфликтуют" />
+        <SectionHeading title="Когда принципы конфликтуют" />
         <ol className="space-y-20 md:space-y-24">
           {conflicts.map((conflict, i) => {
             const right = i % 2 === 1;

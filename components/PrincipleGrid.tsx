@@ -70,9 +70,9 @@ export default function PrincipleGrid() {
   );
 
   return (
-    <section id="principles" className="scroll-mt-24 py-24 md:py-32">
+    <section id="principles" className="scroll-mt-24 py-18 md:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <SectionHeading index="#03" title="Десять принципов" />
+        <SectionHeading title="Десять принципов" />
         <CategoryFilter value={category} onChange={setCategory} />
         <ul className="grid grid-cols-1 items-start gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {cells}

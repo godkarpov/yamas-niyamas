@@ -3,9 +3,9 @@ import { algorithmFinalQuestion, algorithmSteps } from "@/data/principles";
 
 export default function AlgorithmSection() {
   return (
-    <section id="algorithm" className="scroll-mt-24 border-t border-line py-24 md:py-32">
+    <section id="algorithm" className="scroll-mt-24 border-t border-line py-18 md:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <SectionHeading index="#05" title="Разобрать ситуацию" />
+        <SectionHeading title="Разобрать ситуацию" />
         <p className="mx-auto mb-14 max-w-2xl text-center text-base leading-relaxed text-muted">
           Универсальный алгоритм для спорной ситуации
         </p>
